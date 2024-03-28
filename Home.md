@@ -1,1 +1,2 @@
-Welcome to the soulliveA-refactoring wiki!
+
+[Coding Convention](https://github.com/sominyun/SPOT-refactoring/wiki/Coding-Convention)
