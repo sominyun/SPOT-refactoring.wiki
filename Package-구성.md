@@ -1,0 +1,31 @@
+## Package 구성
+
+
+```
+.
+└── src/
+    └── main/
+        └── java/
+            └── com/
+                └── ex/
+                    ├── domain/
+                    │   └── user/
+                    │       ├── presentation // Api-Module/
+                    │       │   └── UserController.java
+                    │       ├── application // Api-Module/
+                    │       │   └── UserService.java
+                    │       ├── domain // Domain-Module/
+                    │       │   ├── User.java
+                    │       │   ├── UserRepository.interface
+                    │       │   ├── UserReader.java
+                    │       │   ├── UserModifier.java
+                    │       │   └── UserAppender.java
+                    │       └── infra // Storage-Module/
+                    │           ├── jpa/
+                    │           │   ├── UserEntity.java
+                    │           │   └── UserJpaRepository.java
+                    │           └── UserRepositoryImpl.java
+                    └── global/
+                        ├── security
+                        └── ...
+```
