@@ -1,4 +1,6 @@
 
+참고 : https://github.com/Kusitms-29th-Kobaco-A/Backend
+
 ```
 .
 └── src/
