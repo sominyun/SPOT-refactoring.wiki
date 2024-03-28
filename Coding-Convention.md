@@ -106,7 +106,9 @@
                                 ├── jpa/
                                 │   ├── entity
                                 │   └── repository
-                                └── UserRepositoryImpl.java```
+                                └── UserRepositoryImpl.java
+
+```
 
 # 클래스 네이밍
 
