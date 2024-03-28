@@ -14,9 +14,9 @@
 │                       └── domain/
 │                           ├── user/
 │                           │   ├── controller/
-│                           │   │   └── DomainController
+│                           │   │   └── DomainController.java
 │                           │   └── service/
-│                           │       └── UserService
+│                           │       └── UserService.java
 │                           └── ...
 ├── Domain-Module/
 │   └── src/
@@ -84,7 +84,9 @@
                     └── ex/
                         └── domain/
                             └── user/
-                                ├── service
+                                ├── service/
+                                │   ├── UserReader.java # User 조회
+                                │   └── UserModifier.java
                                 ├── User.java
                                 └── UserRepository.interface
 ```
