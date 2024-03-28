@@ -41,7 +41,9 @@
                                 ├── jpa/
                                 │   ├── entity
                                 │   └── repository
-                                └── UserRepositoryImpl.java```
+                                └── UserRepositoryImpl.java
+
+```
 
 
 # 패키지
