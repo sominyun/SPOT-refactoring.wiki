@@ -1,7 +1,3 @@
-## Package 구성
-
-
-```
 .
 └── src/
     └── main/
@@ -21,6 +17,7 @@
                     │       │   ├── UserModifier.java
                     │       │   └── UserAppender.java
                     │       └── infra // Storage-Module/
+                    │           ├── UserMapper.java # User <-> UserEntity 변환 담당
                     │           ├── jpa/
                     │           │   ├── UserEntity.java
                     │           │   └── UserJpaRepository.java
@@ -28,4 +25,3 @@
                     └── global/
                         ├── security
                         └── ...
-```
